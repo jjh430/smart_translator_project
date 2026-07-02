@@ -1,0 +1,31 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm project settings
+.idea/
+
+# Model checkpoints and temporary outputs
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# 원본 대용량 병렬 데이터 (AI Hub zip/json, 용량이 커서 GitHub에 올리지 않음)
+data/*.zip
+data/*.json
+
+# 환경 변수/설정 파일 (API 키 등 민감정보 방지용)
+.env
+
+# Streamlit local settings
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
